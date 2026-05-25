@@ -1,0 +1,20 @@
+{
+  "lib": "gsap,scrolltrigger,",
+  "gsap": [],
+  "st": [],
+  "lenis": [],
+  "framer": [],
+  "eases": [
+    "ease:\"insights-client-script-\""
+  ],
+  "durs": [
+    "duration:.7",
+    "duration:1.1",
+    "duration:0"
+  ],
+  "delays": [
+    "delay:.5",
+    "delay:3",
+    "delay:4"
+  ]
+}

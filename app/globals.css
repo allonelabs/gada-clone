@@ -1,0 +1,22 @@
+/* Auto-generated enhancement styles */
+
+.theme-toggle {
+  position: fixed; bottom: 18px; right: 20px; z-index: 300;
+  font-size: 11px; font-weight: 500; text-transform: uppercase;
+  letter-spacing: -0.2px; cursor: pointer; background: none; border: none;
+  padding: 4px 8px; transition: color 0.4s ease, opacity 0.4s ease;
+  font-family: inherit; pointer-events: auto;
+}
+.theme-toggle:hover { opacity: 0.5; }
+[data-theme="light"] .theme-toggle { color: #000; }
+[data-theme="dark"] .theme-toggle, :root:not([data-theme="light"]) .theme-toggle { color: #fff; }
+
+[data-theme="light"], [data-theme="light"] body {
+  background-color: #fff !important; color: #000 !important;
+}
+[data-theme="light"] canvas { filter: invert(1); }
+[data-theme="light"] video { filter: invert(1); }
+
+@media (max-width: 37.49em) {
+  body { font-size: 12px; }
+}
